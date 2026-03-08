@@ -1,0 +1,17 @@
+# Minimalist HTTP Framework
+
+A minimalist HTTP framework built from scratch using only Node.js core modules.
+
+## Features
+
+- ✅ No external dependencies (core modules only)
+- ✅ Clean and intuitive API (like Express)
+- ✅ Middleware support
+- ✅ Error handling
+- ✅ File system persistence
+- ✅ RESTful API endpoints
+
+## Installation
+
+```bash
+npm install
